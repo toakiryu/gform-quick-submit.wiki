@@ -2,7 +2,7 @@
 
 [Website](https://gform-quick-submit.fun117.dev) | [Demo](https://gform-quick-submit.fun117.dev/demo)
 
-## チュートリアル
+## Tutorial
 
 - [日本語](https://github.com/Fun117/gform-quick-submit/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E-%7C-%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)
 - English
